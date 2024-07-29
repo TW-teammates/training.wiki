@@ -24,7 +24,11 @@
 
 Welcome to the training wiki!
 
+##Email
+
 [mary@gurtam.team](mailto:mary@gurtam.team)
+
+##Youtube video
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=x8lBUfEOQOU">
