@@ -7,7 +7,7 @@
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 | user | Use it to provide conceptual information, answering the question "What is this?" |
 
-
+![](https://github.com/TW-teammates/training/blob/main/pexels-pixabay-416160.jpg)
 
 ## Heading 2
 ### Heading 3
