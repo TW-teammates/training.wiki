@@ -1,4 +1,11 @@
-# Heading 1
+# Contents
+
+1. [Table](#table)
+2. [Chilling cat with moustache](#chilling-cat-with-moustache)
+
+
+
+# Table
 
 | Information type | Description |
  --- | ---
@@ -7,6 +14,7 @@
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 | user | Use it to provide conceptual information, answering the question "What is this?" |
 
+## Chilling cat with moustache
 ![](https://github.com/TW-teammates/training/blob/main/pexels-pixabay-416160.jpg)
 
 ## Heading 2
@@ -15,3 +23,11 @@
 ##### Heading 5
 
 Welcome to the training wiki!
+
+[mary@gurtam.team](mailto:mary@gurtam.team)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=x8lBUfEOQOU">
+         <img src="https://img.youtube.com/vi/x8lBUfEOQOU/0.jpg" style="width:100%;">
+      </a>
+</div>
